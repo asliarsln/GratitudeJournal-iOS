@@ -1,0 +1,10 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.p12
+*.mobileprovision
+moments.json
+*Backup*.json
+*Yedek*.json
